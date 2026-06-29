@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.pyc
+
+# The agent's sandbox / scratch area for test runs
+workspace/
+
+# Local model files (GGUF can be large) and secrets
+model/
+*.gguf
+.env
